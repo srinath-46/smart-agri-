@@ -1,0 +1,59 @@
+{
+  "nav": {
+    "home": "Home",
+    "scan": "Scan Crop",
+    "history": "History",
+    "climate": "Climate",
+    "getStarted": "Get Started"
+  },
+  "hero": {
+    "title": "Protect Your Crops",
+    "title2": "Precision AI Detection",
+    "subtitle": "Instantly diagnose plant diseases, receive eco-friendly treatment suggestions, and monitor your farm's health—all from your browser.",
+    "badge": "AI-Powered Agriculture",
+    "startScanning": "Start Scanning Now",
+    "viewHistory": "View Scan History"
+  },
+  "features": {
+    "title1": "Instant Diagnosis",
+    "desc1": "Our CNN models analyze leaf patterns in seconds to identify pathogens.",
+    "title2": "Eco-Friendly Tips",
+    "desc2": "Get sustainable treatment recommendations to reduce pesticide use.",
+    "title3": "Health Tracking",
+    "desc3": "Monitor crop health trends over time with automated history reports."
+  },
+  "scan": {
+    "upload": "Upload Image",
+    "takePhoto": "Take Photo",
+    "processing": "Analyzing...",
+    "dropzone": "Click or drag leaf image here"
+  },
+  "result": {
+    "diagnosis": "DIAGNOSIS",
+    "confidence": "Confidence",
+    "treatment": "Eco-Friendly Treatment",
+    "prevention": "Prevention Guidance",
+    "scanAnother": "Scan Another Plant"
+  },
+  "climate": {
+    "title": "Climate Statistics",
+    "subtitle": "Environmental monitoring and weekly weather trends for better agricultural decisions.",
+    "temp": "Temperature",
+    "humidity": "Humidity",
+    "rainfall": "Rainfall",
+    "windSpeed": "Wind Speed",
+    "trend": "Weekly Health Trend",
+    "risk": "Disease Risk",
+    "uv": "UV Index",
+    "dailyAvg": "Daily Average",
+    "relHum": "Relative Humidity",
+    "totalPrecip": "Total Precipitation",
+    "avgSpeed": "Average Speed",
+    "weeklyDesc": "Aggregate metrics for the past 7 days in {{location}}.",
+    "idealConditions": "Weather conditions are ideal for crop growth.",
+    "conduciveConditions": "Weather conditions are conducive for crop growth.",
+    "low": "Low",
+    "moderate": "Moderate",
+    "high": "High"
+  }
+}

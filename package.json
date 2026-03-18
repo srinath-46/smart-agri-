@@ -1,0 +1,12 @@
+{
+  "name": "plant-disease-app-deployment",
+  "version": "1.0.0",
+  "description": "Root configuration for full-stack deployment",
+  "scripts": {
+    "build": "cd frontend && npm install && npm run build && cd ../backend && npm install",
+    "start": "cd backend && npm start"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
